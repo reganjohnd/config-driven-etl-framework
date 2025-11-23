@@ -108,19 +108,19 @@ Unique insert_ids: 2,535
 **Sample Data**:
 ```json
 Event 1:
-Type: DBS: Product Shop flyover
-User: 634443762317
-Properties: {"role_no": "1", "group_no": "COB", "location": "My benefits"}
+Type: page_view
+User: 1234567890
+Properties: {"page": "home", "section": "navigation"}
 
 Event 2:
-Type: PS: Flyover completed
-User: 634443762317
-Properties: {"role_no": "1", "group_no": "COB"}
+Type: button_click
+User: 1234567890
+Properties: {"button_name": "submit", "page": "home"}
 
 Event 3:
-Type: PS: Learn more
-User: 634443762317
-Properties: {"product_code": "MCDTHLSD"}
+Type: item_viewed
+User: 1234567890
+Properties: {"item_id": "ABC123"}
 ```
 
 ### Test 7: Data Quality Analysis ✅
@@ -129,11 +129,11 @@ Properties: {"product_code": "MCDTHLSD"}
 **Event Type Distribution**:
 | Event Type | Count |
 |-----------|-------|
-| PS: Wallet level 1 viewed | 454 |
-| DBS: Product Shop flyover | 453 |
-| PS: Flyover completed | 411 |
-| PS: Footer clicked | 392 |
-| PS: Left menu clicked | 179 |
+| page_view | 454 |
+| button_click | 453 |
+| form_submit | 411 |
+| navigation_click | 392 |
+| menu_interaction | 179 |
 
 **User Statistics**:
 - Unique Users (amplitude_id): 428
